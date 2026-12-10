@@ -17,7 +17,7 @@ Songs and settings are stored on the device (IndexedDB / localStorage). No accou
 ```
 npm install
 npm run build
-npm run preview      # http://localhost:8788 (serves the app and the /api functions)
+npm run preview      # http://localhost:8788 (serves the app and the /api endpoints)
 npm test
 ```
 
@@ -25,7 +25,7 @@ npm test
 
 ## Deploy
 
-Cloudflare Pages: build command `npm run build`, output `dist`, root directory `guitar`. The `functions/` folder becomes the `/api/search` and `/api/tab` endpoints.
+Cloudflare Workers (Git import): root directory `guitar`, build command `npm ci && npm run build`, deploy command `npx wrangler deploy`. `wrangler.jsonc` serves `dist/` and routes `/api/*` to `worker/index.ts`, which calls the handlers in `functions/api/`. (The `functions/` folder also works as-is on Cloudflare Pages.)
 
 ## Notes
 

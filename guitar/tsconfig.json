@@ -12,5 +12,5 @@
     "isolatedModules": true,
     "types": ["vite/client", "node"]
   },
-  "include": ["src", "functions", "test"]
+  "include": ["src", "functions", "test", "worker"]
 }

@@ -44,7 +44,7 @@ export function parseSearch(store: any): UgSearchResult[] {
   const out: UgSearchResult[] = []
   for (const r of results) {
     if (!r?.tab_url || !r.type || r.marketing_type) continue // skip paid "Pro"/"official" entries
-    if (!['Chords', 'Tab', 'Ukulele Chords'].includes(r.type)) continue
+    if (!['Chords', 'Tab'].includes(r.type)) continue
     const rating = Number(r.rating) || 0
     const votes = Number(r.votes) || 0
     // Bayesian-ish: pull low-vote ratings towards 4.0

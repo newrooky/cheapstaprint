@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "wrangler pages dev dist --port 8788",
+    "preview": "wrangler dev --port 8788",
     "test": "vitest run"
   },
   "dependencies": {
